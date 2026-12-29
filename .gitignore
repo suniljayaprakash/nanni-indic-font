@@ -23,7 +23,8 @@ apply_mkmk_fix.py
 reports/
 /*.svg
 
-# Local working sources & checklists (canonical source is sources/Nanni-Regular.ufo)
+# Local working sources, task checklists & proofs (canonical source is sources/Nanni-Regular.ufo)
+tasks/
 sources/*.glyphs
 sources/*.glyphspackage/
 docs/google_fonts_latin_fix_roadmap.md
