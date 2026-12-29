@@ -2588,7 +2588,7 @@ feature abvm {
 		pos mark uni0CCD0CDE <anchor 150 0> mark @mark_vattu;
 		pos mark uni0CCD0CDE.following <anchor 478 0> mark @mark_vattu;
 		pos mark uni0CC3.below.following <anchor 356 0> mark @mark_vattu;
-		pos mark uni0CD6.below.following <anchor 219 0> mark @mark_vattu;
+		pos mark uni0CD6.below.following <anchor 350 0> mark @mark_vattu;
 		pos mark uni0CC4.below.following <anchor 628 0> mark @mark_vattu;
 	} mkmk_abvm_knd2_vattu;
 	lookupflag 0;
@@ -3046,7 +3046,7 @@ feature blwm {
 		pos mark uni0CCD0CDE <anchor 150 0> mark @mark_vattu;
 		pos mark uni0CCD0CDE.following <anchor 478 0> mark @mark_vattu;
 		pos mark uni0CC3.below.following <anchor 356 0> mark @mark_vattu;
-		pos mark uni0CD6.below.following <anchor 219 0> mark @mark_vattu;
+		pos mark uni0CD6.below.following <anchor 350 0> mark @mark_vattu;
 		pos mark uni0CC4.below.following <anchor 628 0> mark @mark_vattu;
 	} mkmk_blwm_knd2_vattu;
 	lookupflag 0;
