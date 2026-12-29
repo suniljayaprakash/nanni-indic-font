@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotlessj" format="2">
+  <advance width="252"/>
+  <unicode hex="0237"/>
+  <anchor x="113" y="555" name="top"/>
+  <anchor x="56" y="-207" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="152" y="511" type="qcurve" smooth="yes"/>
+      <point x="148" y="527"/>
+      <point x="119" y="544"/>
+      <point x="87" y="536"/>
+      <point x="70" y="507"/>
+      <point x="74" y="491" type="qcurve" smooth="yes"/>
+      <point x="82" y="462"/>
+      <point x="92" y="355" type="qcurve" smooth="yes"/>
+      <point x="102" y="232"/>
+      <point x="102" y="128" type="qcurve" smooth="yes"/>
+      <point x="102" y="-3"/>
+      <point x="87" y="-75" type="qcurve" smooth="yes"/>
+      <point x="80" y="-108"/>
+      <point x="69" y="-124" type="qcurve"/>
+      <point x="68" y="-125" type="line"/>
+      <point x="68" y="-126" type="line"/>
+      <point x="35" y="-115"/>
+      <point x="17" y="-88" type="qcurve"/>
+      <point x="10" y="-74"/>
+      <point x="-23" y="-64"/>
+      <point x="-51" y="-80"/>
+      <point x="-60" y="-113"/>
+      <point x="-52" y="-127" type="qcurve" smooth="yes"/>
+      <point x="-37" y="-154"/>
+      <point x="25" y="-198"/>
+      <point x="56" y="-205" type="qcurve" smooth="yes"/>
+      <point x="104" y="-214"/>
+      <point x="135" y="-170" type="qcurve" smooth="yes"/>
+      <point x="154" y="-142"/>
+      <point x="165" y="-92" type="qcurve" smooth="yes"/>
+      <point x="182" y="-14"/>
+      <point x="182" y="128" type="qcurve" smooth="yes"/>
+      <point x="182" y="241"/>
+      <point x="171" y="362" type="qcurve" smooth="yes"/>
+      <point x="161" y="474"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-25 19:41:09 +0000</string>
+    </dict>
+  </lib>
+</glyph>

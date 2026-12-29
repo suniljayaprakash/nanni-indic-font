@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Gbreve" format="2">
-  <advance width="1395"/>
+  <advance width="768"/>
   <unicode hex="011E"/>
   <outline>
     <component base="G"/>
-    <component base="breve" xOffset="243" yOffset="344"/>
+    <component base="brevecomb" xOffset="395" yOffset="205"/>
   </outline>
 </glyph>

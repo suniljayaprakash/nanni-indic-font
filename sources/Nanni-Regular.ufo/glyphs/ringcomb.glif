@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringcomb" format="2">
+  <unicode hex="030A"/>
+  <anchor x="0" y="560" name="_top"/>
+  <outline>
+    <contour>
+      <point x="21.25" y="681.4499999999999" type="qcurve"/>
+      <point x="22.099999999999994" y="680.6" type="line"/>
+      <point x="23.799999999999983" y="672.9499999999999"/>
+      <point x="22.099999999999994" y="663.6" type="qcurve"/>
+      <point x="19.549999999999983" y="643.1999999999999"/>
+      <point x="10.199999999999989" y="635.55" type="qcurve" smooth="yes"/>
+      <point x="-0.8500000000000227" y="626.1999999999999"/>
+      <point x="-19.55000000000001" y="630.4499999999999" type="qcurve"/>
+      <point x="-20.400000000000006" y="631.3"/>
+      <point x="-20.400000000000006" y="632.15" type="qcurve"/>
+      <point x="-22.10000000000001" y="635.55" type="line"/>
+      <point x="-25.500000000000014" y="648.3"/>
+      <point x="-22.950000000000003" y="658.5" type="qcurve"/>
+      <point x="-19.55000000000001" y="677.1999999999999"/>
+      <point x="-10.200000000000017" y="686.55" type="qcurve"/>
+      <point x="-9.350000000000023" y="686.55"/>
+      <point x="-8.5" y="687.4" type="qcurve"/>
+      <point x="5.949999999999989" y="677.1999999999999"/>
+    </contour>
+    <contour>
+      <point x="39.94999999999999" y="752.0" type="qcurve"/>
+      <point x="30.599999999999994" y="761.35"/>
+      <point x="16.149999999999977" y="761.35" type="qcurve" smooth="yes"/>
+      <point x="-71.4" y="761.35"/>
+      <point x="-90.10000000000001" y="671.25" type="qcurve" smooth="yes"/>
+      <point x="-96.05000000000001" y="643.1999999999999"/>
+      <point x="-86.70000000000002" y="616.0" type="qcurve" smooth="yes"/>
+      <point x="-81.60000000000001" y="599.0"/>
+      <point x="-71.4" y="586.25" type="qcurve" smooth="yes"/>
+      <point x="-57.80000000000001" y="570.0999999999999"/>
+      <point x="-37.400000000000006" y="565.0" type="qcurve" smooth="yes"/>
+      <point x="18.69999999999999" y="552.25"/>
+      <point x="55.25" y="584.55" type="qcurve" smooth="yes"/>
+      <point x="85.0" y="611.75"/>
+      <point x="90.1" y="655.9499999999999" type="qcurve" smooth="yes"/>
+      <point x="94.35" y="697.6"/>
+      <point x="75.64999999999998" y="726.5" type="qcurve" smooth="yes"/>
+      <point x="61.19999999999999" y="747.75"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-25 19:39:34 +0000</string>
+      <key>public.openTypeCategories</key>
+      <string>mark</string>
+    </dict>
+  </lib>
+</glyph>
