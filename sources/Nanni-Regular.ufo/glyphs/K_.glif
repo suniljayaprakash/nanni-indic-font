@@ -5,6 +5,8 @@
   <note>
 K
 </note>
+  <anchor x="294" y="750" name="top"/>
+  <anchor x="290" y="0" name="bottom"/>
   <outline>
     <contour>
       <point x="499" y="652" type="qcurve"/>

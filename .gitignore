@@ -17,8 +17,17 @@ __pycache__/
 # Temporary scripts & reports
 fontbakery-report*.txt
 parse_fails_*.py
+scratch_*.py
+apply_mkmk_fix.py
 *temp*
 reports/
+/*.svg
+
+# Local working sources & checklists (canonical source is sources/Nanni-Regular.ufo)
+sources/*.glyphs
+sources/*.glyphspackage/
+docs/google_fonts_latin_fix_roadmap.md
+docs/latin_fix_checklist.html
 
 # Font build directories
 build/

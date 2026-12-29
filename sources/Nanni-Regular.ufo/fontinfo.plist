@@ -12,6 +12,8 @@
     <integer>-600</integer>
     <key>familyName</key>
     <string>Nanni</string>
+    <key>guidelines</key>
+    <array/>
     <key>italicAngle</key>
     <integer>0</integer>
     <key>openTypeHeadCreated</key>
@@ -61,7 +63,7 @@
     <key>openTypeOS2VendorID</key>
     <string>NANI</string>
     <key>openTypeOS2WinAscent</key>
-    <integer>1960</integer>
+    <integer>1300</integer>
     <key>openTypeOS2WinDescent</key>
     <integer>900</integer>
     <key>postscriptBlueValues</key>
@@ -69,8 +71,18 @@
       <integer>0</integer>
       <integer>0</integer>
     </array>
+    <key>postscriptFamilyBlues</key>
+    <array/>
+    <key>postscriptFamilyOtherBlues</key>
+    <array/>
     <key>postscriptFontName</key>
     <string>Nanni-Regular</string>
+    <key>postscriptOtherBlues</key>
+    <array/>
+    <key>postscriptStemSnapH</key>
+    <array/>
+    <key>postscriptStemSnapV</key>
+    <array/>
     <key>postscriptUnderlinePosition</key>
     <integer>-100</integer>
     <key>postscriptUnderlineThickness</key>
